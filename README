@@ -32,4 +32,6 @@ Automates the following on the Snipe-IT demo site:
 - The demo site may be reset periodically; if login fails, verify the demo URL and credentials.
 - UI selectors might change — if the script fails to locate a button or field, update the selectors in `Program.cs`.
 - If you want CI (GitHub Actions), add a workflow that installs .NET, installs Playwright browsers (`playwright install --with-deps`) and runs `dotnet run`.
+- Please Rerun the Script if the Automation gets stuck.
+
 

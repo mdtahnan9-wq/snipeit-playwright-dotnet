@@ -1,0 +1,35 @@
+# Snipe-IT Playwright Automation (C# .NET)
+
+## What this does
+Automates the following on the Snipe-IT demo site:
+- Login to https://demo.snipeitapp.com
+- Create a new MacBook Pro 13" asset with status "Ready to Deploy" and assign (checkout) to a user
+- Search the assets list to verify creation
+- Open the asset details page and validate fields and History
+
+## Prerequisites
+- .NET 8 SDK (or latest supported by your environment)
+- Node & Playwright CLI installed via:
+  - `dotnet tool install --global Microsoft.Playwright.CLI`
+  - `playwright install`
+- Internet access to https://demo.snipeitapp.com
+
+## Run locally
+1. Clone the repo.
+2. From project directory:
+    dotnet restore
+    playwright install
+    dotnet run
+
+3. Optional: Edit `Program.cs` to set `Headless = false` for visible browser.
+
+## Credentials used
+- Username: `admin`
+- Password: `password`
+(Source: Snipe-IT official demo page.)
+
+## Notes
+- The demo site may be reset periodically; if login fails, verify the demo URL and credentials.
+- UI selectors might change — if the script fails to locate a button or field, update the selectors in `Program.cs`.
+- If you want CI (GitHub Actions), add a workflow that installs .NET, installs Playwright browsers (`playwright install --with-deps`) and runs `dotnet run`.
+
